@@ -47,7 +47,8 @@ The design combines ping-pong DMA, FreeRTOS task scheduling, exact fixed-point a
 - [Accuracy validation](#accuracy-validation)
 - [Engineering optimizations](#engineering-optimizations)
 - [Troubleshooting](#troubleshooting)
-- [Third-party software and licensing](#third-party-software-and-licensing)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
 
 ## Features
 
