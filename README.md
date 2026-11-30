@@ -428,10 +428,27 @@ Measured median DSP time at 100 kHz with LPF bypassed decreased from 3,148 µs i
 | Python import error | Install dependencies with the same environment interpreter |
 | Crowded display | Hide setup/stats, resize Lab Tools or disable peak labels |
 
-## Third-party software and licensing
+## License
 
-- PSoC Creator and PSoC 5LP component APIs: Cypress / Infineon, subject to their applicable terms.
-- [FreeRTOS Kernel](https://github.com/FreeRTOS/FreeRTOS-Kernel): bundled V11.3.1 source files retain their MIT license and copyright notices.
-- [Python](https://www.python.org/), [PyQt5](https://www.riverbankcomputing.com/software/pyqt/), [PyQtGraph](https://www.pyqtgraph.org/), [PySerial](https://pyserial.readthedocs.io/), [NumPy](https://numpy.org/) and [SciPy](https://scipy.org/): installed separately under their respective licenses.
+This repository contains separately licensed components:
 
-No blanket open-source license is asserted for the project. Third-party rights and the applicable institutional and project ownership terms remain in effect. Publication and reuse require the relevant permissions.
+| Component | License |
+| :--- | :--- |
+| Original embedded application firmware | [MIT](firmware/LICENSE) |
+| Python desktop application | [GPL-3.0-only](dashboard/LICENSE) |
+| FreeRTOS Kernel | MIT (original copyright notices retained) |
+| PSoC Creator generated components | Applicable Cypress / Infineon license terms |
+
+Copyright (c) 2026 The Project Contributors.
+
+Third-party components retain their respective copyright notices and licenses. The project licenses do not supersede any third-party licensing terms.
+
+## Acknowledgements
+
+- [Infineon PSoC Creator](https://www.infineon.com/) — Embedded development environment and hardware component generation.
+- [FreeRTOS](https://www.freertos.org/) — Real-time operating system.
+- [Python](https://www.python.org/) — Desktop application development.
+- [PyQt5](https://www.riverbankcomputing.com/software/pyqt/) — Graphical user interface.
+- [PyQtGraph](https://www.pyqtgraph.org/) — Real-time spectrum visualization.
+- [PySerial](https://pyserial.readthedocs.io/) — USB CDC communication.
+- [NumPy](https://numpy.org/) and [SciPy](https://scipy.org/) — Numerical processing and digital filter design.
