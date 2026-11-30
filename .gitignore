@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PSoC Creator generated files
+**/Generated_Source/
+**/codegentemp/
+**/CortexM3/
+**/Export/
+*.cyfit
+*.cyprj.*
+*.cywrk.*
+*.log
+
+# Compiler output
+*.o
+*.elf
+*.hex
+*.lst
+*.map
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment configuration
+.env
+.env.*
