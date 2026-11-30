@@ -1,16 +1,9 @@
 /*
-
- * ========================================
+ * PSoC 5LP Real-Time Spectrum Analyzer
  *
- * Copyright IIITB, 2026
- * All Rights Reserved
- * UNPUBLISHED, LICENSED SOFTWARE.
- *
- * CONFIDENTIAL AND PROPRIETARY INFORMATION
- * WHICH IS THE PROPERTY OF IIITB.
- *
- * ========================================
-*/
+ * Copyright (c) 2026 The Project Contributors
+ * SPDX-License-Identifier: MIT
+ */
 #include "project.h"
 
 #include <stdint.h>
